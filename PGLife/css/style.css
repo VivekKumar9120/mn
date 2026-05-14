@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+}
+
+.banner {
+    text-align: center;
+    padding: 50px;
+    background: #007bff;
+    color: white;
+}
+
+.card {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin: 10px;
+}
